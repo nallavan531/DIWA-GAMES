@@ -131,6 +131,12 @@ const games = [
     appLink: "https://diwaavt.mba?pid=485030290&channel=2010002&pkg=com.diwaavtwhl.app"
     },
 
+    {
+    name: "DIWA joy",
+    image: "game22.jpg",
+    appLink: "https://diwajoyshare.info?pid=535164127&channel=2010002&pkg=com.diwajoy002.app"
+   },
+
 ];
 
 
